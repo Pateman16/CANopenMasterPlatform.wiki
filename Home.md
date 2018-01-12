@@ -1,5 +1,7 @@
 Welcome to the CANopenMasterPlatform wiki!
 
+
+The canOpenBUS.py is the main file of this repository and this is a flowchart of how it works.
 ![](https://github.com/Pateman16/CANopenMasterPlatform/blob/master/flowChartCANopenMotors.PNG)
 
 In the getModel() function it is needed a raspberry pi with a sensehat that sends out pitch and roll.
