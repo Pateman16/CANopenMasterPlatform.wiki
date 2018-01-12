@@ -11,3 +11,4 @@ The CANopen for python is based upon Christian Sandbergs [CANopen for python](ht
 
 The CAN communication is done with Ixxat's CAN-To-USB device
 
+For documentation on the SVAB joysticks see: [Joystick L8](https://github.com/Pateman16/CANopenMasterPlatform/blob/master/Joystick%20L8.pdf) and [Joystick CAN profile](https://github.com/Pateman16/CANopenMasterPlatform/blob/master/MACS%20Grip%20_%20Joystick%20CAN%20Profile.pdf)
